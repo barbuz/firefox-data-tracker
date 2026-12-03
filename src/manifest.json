@@ -3,6 +3,11 @@
   "name": "Data Tracker",
   "version": "1.5.1",
   "description": "Locally logs how much data each site downloads, with a filterable dashboard.",
+  "homepage_url": "https://github.com/barbuz/firefox-data-tracker",
+  "developer": {
+    "name": "barbuz",
+    "url": "https://barbuz.github.io"
+  },
   "icons": {
     "48": "icons/icon-48.png",
     "96": "icons/icon-96.png",
