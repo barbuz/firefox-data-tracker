@@ -242,4 +242,4 @@ extension's entry in the Android add-ons list.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). The licence covers the code, not the icon set; see [NOTICE](NOTICE).
