@@ -240,6 +240,17 @@ About Firefox → tap the Firefox logo five times → Settings → Install Exten
 from File** and pick the downloaded `.xpi`. The dashboard is available under the
 extension's entry in the Android add-ons list.
 
+## Feedback
+
+**Report a bug** at the foot of the dashboard opens the feedback form on
+<https://barbuz.github.io/feedback/?app=data-tracker>. Say what looked wrong and
+what you expected; the browser details go with it if you leave the box ticked.
+
+The report does **not** carry the detailed log, and that is deliberate. The log
+is your browsing history, and this extension's promise is that it never leaves
+your machine. If a bug is in how a number is computed, the export is still yours
+to attach by email — but nothing sends it for you.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). The licence covers the code, not the icon set; see [NOTICE](NOTICE).

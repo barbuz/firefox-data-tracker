@@ -140,3 +140,15 @@ tr.expandable:hover .row-toggle { color: var(--accent); }
 .host-key.note { font-style: italic; }
 
 .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+
+/* The one way out of the extension. A plain link, not a branded footer: this UI
+   keeps Firefox's own palette and type, and the credit lives in the manifest. */
+.foot {
+  padding: 0 20px 24px;
+  font-size: 12px;
+}
+.foot a {
+  color: var(--muted);
+  text-decoration: none;
+}
+.foot a:hover { color: var(--accent); }

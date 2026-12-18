@@ -162,3 +162,14 @@ When changing the storage shape, update `mergeDay`/`accumulate` in
 - The AMO add-on ID is `data-usage-tracker@example.local`. It is permanent and
   must not change when the display name or package name changes.
 - Unit tests live in `test/*.test.js` and import directly from `src/lib/`.
+
+## Feedback
+
+The dashboard footer links to the hub's feedback form with `?app=data-tracker`
+(see `src/ui/dashboard.html`). The link is the only feedback route: there is no
+`localStorage` handoff, because the hub's handoff relies on a shared origin and
+an extension page runs on `moz-extension://`. The report travels as text.
+
+The report deliberately carries no log. The only log here is the user's browsing
+history, and the extension promises it never leaves the browser; handing it to a
+web form would break that promise in the one place a reviewer would look.
